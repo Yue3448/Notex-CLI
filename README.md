@@ -3,10 +3,16 @@
 # NOTEX-CLI
 A terminal workspace for capturing notes, tracking tasks, and keeping your next move in sight.
 
-![Version](https://img.shields.io/badge/version-1.0.0-22c55e?style=flat-square)
-![Python](https://img.shields.io/badge/built_with-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/storage-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Local](https://img.shields.io/badge/local-first-f59e0b?style=flat-square)
+![Version 1.0.1](https://img.shields.io/badge/version-1.0.1-2563EB?style=for-the-badge)
+![Built with Python](https://img.shields.io/badge/built_with-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![SQLite storage](https://img.shields.io/badge/storage-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](#storage)
+![Terminal UI powered by Rich](https://img.shields.io/badge/terminal_UI-Rich-7C3AED?style=for-the-badge)
+
+[![Tests with pytest](https://img.shields.io/badge/tests-pytest-0E7490?style=for-the-badge&logo=pytest&logoColor=white)](#development)
+![Works offline](https://img.shields.io/badge/works-offline-047857?style=for-the-badge)
+[![MIT License](https://img.shields.io/badge/license-MIT-A16207?style=for-the-badge)](LICENSE)
+
+**English** · [Русский](README.ru.md)
 
 [Quick start](#quick-start) · [Commands](#command-reference) · [Development](#development)
 
@@ -25,7 +31,7 @@ NOTEX-CLI brings notes and tasks into one interactive terminal interface, with s
  ██║ ╚████║╚██████╔╝   ██║   ███████╗██╔╝ ██╗
  ╚═╝  ╚═══╝ ╚═════╝    ╚═╝   ╚══════╝╚═╝  ╚═╝
 
-NOTEX · v1.0.0 · sort: none ────────────────────────────────────────────
+NOTEX · v1.0.1 · sort: none ────────────────────────────────────────────
     # NOTE                                                  TIME    DATE
 ▎ ✓ 1 Write the README ···································· 10:24  today
 ▎ ○ 2 Explore SQLite ······································ 10:27
